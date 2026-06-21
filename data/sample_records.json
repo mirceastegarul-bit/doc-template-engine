@@ -1,0 +1,172 @@
+[
+  {
+    "id": "client-001",
+    "provider": {
+      "name": "Vertex Studio Ltd.",
+      "address": "14 Meridian Court",
+      "city": "Bristol",
+      "state": "England",
+      "postcode": "BS1 4QZ",
+      "email": "hello@vertexstudio.io",
+      "signatory": "Jordan Alcott",
+      "title": "Managing Director"
+    },
+    "client": {
+      "name": "Priya Nair",
+      "company": "Luminary Analytics Inc.",
+      "address": "330 Westfield Boulevard, Suite 9",
+      "city": "Austin",
+      "state": "TX",
+      "postcode": "78701",
+      "email": "priya.nair@luminaryanalytics.com",
+      "signatory": "Priya Nair",
+      "title": "Chief Executive Officer",
+      "nda_required": "true"
+    },
+    "engagement": {
+      "date": "2026-07-01",
+      "reference": "VSL-2026-0041",
+      "service_type": "data engineering and analytics platform",
+      "start_date": "2026-07-15",
+      "fixed_end": "true",
+      "end_date": "2026-12-31",
+      "governing_jurisdiction": "England and Wales"
+    },
+    "billing": {
+      "model": "fixed",
+      "fixed_fee": "£48,000",
+      "retainer": "0",
+      "payment_terms": "30",
+      "frequency": "monthly"
+    },
+    "confidentiality": {
+      "years": "3"
+    }
+  },
+  {
+    "id": "client-002",
+    "provider": {
+      "name": "Vertex Studio Ltd.",
+      "address": "14 Meridian Court",
+      "city": "Bristol",
+      "state": "England",
+      "postcode": "BS1 4QZ",
+      "email": "hello@vertexstudio.io",
+      "signatory": "Jordan Alcott",
+      "title": "Managing Director"
+    },
+    "client": {
+      "name": "Marcus Delacroix",
+      "company": "Ironclad Ventures GmbH",
+      "address": "Unter den Linden 72",
+      "city": "Berlin",
+      "state": "Berlin",
+      "postcode": "10117",
+      "email": "m.delacroix@ironclad.de",
+      "signatory": "Marcus Delacroix",
+      "title": "Head of Product",
+      "nda_required": "false"
+    },
+    "engagement": {
+      "date": "2026-07-08",
+      "reference": "VSL-2026-0042",
+      "service_type": "product design and UX consulting",
+      "start_date": "2026-08-01",
+      "fixed_end": "false",
+      "governing_jurisdiction": "England and Wales"
+    },
+    "billing": {
+      "model": "hourly",
+      "rate": "£185",
+      "retainer": "£2,500",
+      "payment_terms": "14",
+      "frequency": "bi-weekly"
+    },
+    "confidentiality": {
+      "years": "2"
+    }
+  },
+  {
+    "id": "client-003",
+    "provider": {
+      "name": "Vertex Studio Ltd.",
+      "address": "14 Meridian Court",
+      "city": "Bristol",
+      "state": "England",
+      "postcode": "BS1 4QZ",
+      "email": "hello@vertexstudio.io",
+      "signatory": "Jordan Alcott",
+      "title": "Managing Director"
+    },
+    "client": {
+      "name": "Saoirse Brennan",
+      "company": "ClearPath Education Ltd.",
+      "address": "22 Grafton Street",
+      "city": "Dublin",
+      "state": "Leinster",
+      "postcode": "D02 XY12",
+      "email": "saoirse@clearpathED.ie",
+      "signatory": "Saoirse Brennan",
+      "title": "Director of Operations",
+      "nda_required": "true"
+    },
+    "engagement": {
+      "date": "2026-07-15",
+      "reference": "VSL-2026-0043",
+      "service_type": "learning management system development",
+      "start_date": "2026-09-01",
+      "fixed_end": "true",
+      "end_date": "2027-03-31",
+      "governing_jurisdiction": "Republic of Ireland"
+    },
+    "billing": {
+      "model": "fixed",
+      "fixed_fee": "€72,000",
+      "retainer": "€1,800",
+      "payment_terms": "30",
+      "frequency": "monthly"
+    },
+    "confidentiality": {
+      "years": "5"
+    }
+  },
+  {
+    "id": "client-004-incomplete",
+    "provider": {
+      "name": "Vertex Studio Ltd.",
+      "address": "14 Meridian Court",
+      "city": "Bristol",
+      "state": "England",
+      "postcode": "BS1 4QZ",
+      "email": "hello@vertexstudio.io",
+      "signatory": "Jordan Alcott",
+      "title": "Managing Director"
+    },
+    "client": {
+      "name": "Tobias Fennig",
+      "company": "Quorum Systems AG",
+      "address": "Bahnhofstrasse 10",
+      "city": "Zurich",
+      "state": "Zurich",
+      "postcode": "8001",
+      "email": "tobias.fennig@quorum.ch",
+      "nda_required": "true"
+    },
+    "engagement": {
+      "date": "2026-07-20",
+      "reference": "VSL-2026-0044",
+      "service_type": "cloud infrastructure and DevOps",
+      "start_date": "2026-08-15",
+      "fixed_end": "true"
+    },
+    "billing": {
+      "model": "hourly",
+      "rate": "£210",
+      "retainer": "0",
+      "frequency": "monthly"
+    },
+    "confidentiality": {
+      "years": "3"
+    }
+  }
+]

@@ -1,0 +1,115 @@
+SERVICE ENGAGEMENT AGREEMENT
+=============================
+
+Date: << engagement.date >>
+Agreement Reference: << engagement.reference >>
+
+PARTIES
+-------
+
+Service Provider:
+  << provider.name >>
+  << provider.address >>
+  << provider.city >>, << provider.state >> << provider.postcode >>
+  Contact: << provider.email >>
+
+Client:
+  << client.name >>
+  << client.company >>
+  << client.address >>
+  << client.city >>, << client.state >> << client.postcode >>
+  Contact: << client.email >>
+
+SCOPE OF SERVICES
+-----------------
+
+This Agreement governs the provision of << engagement.service_type >> services
+as described in the Statement of Work attached hereto and incorporated by reference.
+
+The engagement is scheduled to commence on << engagement.start_date >> and
+[[ IF engagement.fixed_end == true ]]
+conclude on << engagement.end_date >> unless extended by mutual written agreement.
+[[ ELSE ]]
+continue on a rolling basis until either party provides thirty (30) days'
+written notice of termination.
+[[ ENDIF ]]
+
+FEES AND PAYMENT
+----------------
+
+[[ IF billing.model == hourly ]]
+Services will be billed at a rate of << billing.rate >> per hour.
+Invoices will be issued << billing.frequency >> and are due within
+<< billing.payment_terms >> days of receipt.
+[[ ELSE ]]
+Services will be billed at a fixed project fee of << billing.fixed_fee >>.
+Payment is due in two equal instalments: fifty percent (50%) upon execution
+of this Agreement and fifty percent (50%) upon final delivery.
+[[ ENDIF ]]
+
+[[ IF billing.retainer > 0 ]]
+A monthly retainer of << billing.retainer >> applies for ongoing advisory
+access outside agreed project deliverables.
+[[ ENDIF ]]
+
+INTELLECTUAL PROPERTY
+---------------------
+
+All work product created exclusively for the Client under this Agreement
+shall become the sole property of << client.name >> upon receipt of full
+payment. The Service Provider retains the right to reference the engagement
+in general terms for portfolio purposes.
+
+CONFIDENTIALITY
+---------------
+
+Both parties agree to keep confidential all non-public information exchanged
+in the course of this engagement. This obligation survives termination of the
+Agreement for a period of << confidentiality.years >> years.
+
+[[ IF client.nda_required == true ]]
+A separate Non-Disclosure Agreement has been executed concurrently with this
+Agreement and is incorporated herein by reference.
+[[ ELSE ]]
+The confidentiality provisions of this Agreement constitute the entire
+non-disclosure arrangement between the parties.
+[[ ENDIF ]]
+
+LIMITATION OF LIABILITY
+------------------------
+
+In no event shall either party be liable for indirect, incidental, or
+consequential damages arising from this engagement. The total liability of
+the Service Provider under this Agreement shall not exceed the total fees
+paid by the Client in the three (3) months preceding the claim.
+
+GOVERNING LAW
+-------------
+
+This Agreement shall be governed by and construed in accordance with the
+laws of << engagement.governing_jurisdiction >>.
+
+SIGNATURES
+----------
+
+By signing below, the parties agree to the terms of this Service Engagement
+Agreement.
+
+Service Provider:
+
+_____________________________          Date: _______________
+<< provider.signatory >>
+<< provider.title >>
+<< provider.name >>
+
+
+Client:
+
+_____________________________          Date: _______________
+<< client.signatory >>
+<< client.title >>
+<< client.company >>
+
+
+---
+END OF AGREEMENT — << engagement.reference >>
